@@ -1,0 +1,19 @@
+.main-layout{
+    position: absolute;
+    top: 5%;
+    font-size: 1.2em;
+    color: blueviolet;
+}
+.title{
+    position: fixed;
+    top: 5%;
+    font-size: 4em; ;
+    color: blueviolet;
+}
+body{
+    background-image: url(download.gif);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+}
